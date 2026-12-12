@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "xhs-9362-candidate",
+      "name": "小红书 · 视频笔记（9.36.2）",
+      "packageName": "com.xingin.xhs",
+      "enabled": false,
+      "status": "device-path-tested",
+      "note": "小米14 / Android16 / 小红书9.36.2：10次上下滑动、首页和评论路径通过，进度从20秒移到68秒。其他页面与版本待验证。",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "class": "com.xingin.redview.seekbar.VideoSeekBar"
+            },
+            {
+              "id": "com.xingin.xhs:id/noteContentLayout"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "class": "android.widget.EditText"
+        }
+      ],
+      "seek": []
+    },
+    {
+      "id": "x-1245-candidate",
+      "name": "X · 沉浸视频（12.45.1）",
+      "packageName": "com.twitter.android",
+      "enabled": false,
+      "status": "device-path-tested",
+      "note": "小米14 / Android16 / X12.45.1-prod.01：10次上下滑动、暂停、进度回拖、搜索与评论路径通过。其他版本和视频形态待验证。",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "id": "ImmersiveVideo"
+            },
+            {
+              "id": "VideoTab"
+            },
+            {
+              "class": "android.widget.SeekBar"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "id": "post-detail-reply-text-field"
+        }
+      ],
+      "seek": []
+    },
+    {
+      "id": "dewu-650-candidate",
+      "name": "得物 · 视频详情（6.5.0）",
+      "packageName": "com.shizhuang.duapp",
+      "enabled": false,
+      "status": "device-path-tested",
+      "note": "小米14 / Android16 / 得物6.5.0：10次上下滑动、首页/图文/评论路径通过。进度重放已执行，但实际播放位置未量化确认。",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "id": "com.shizhuang.duapp:id/videoItemRootLayout"
+            },
+            {
+              "id": "com.shizhuang.duapp:id/seekBarVideoV2"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "id": "com.shizhuang.duapp:id/flCommentRoot"
+        },
+        {
+          "id": "com.shizhuang.duapp:id/design_bottom_sheet"
+        }
+      ],
+      "seek": [
+        {
+          "id": "com.shizhuang.duapp:id/seekBarVideoV2"
+        }
+      ]
+    }
+  ]
+}

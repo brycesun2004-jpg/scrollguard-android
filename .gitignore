@@ -1,0 +1,7 @@
+.toolchain/
+.gradle/
+**/build/
+local.properties
+research/upstream/
+research/device/
+outputs/

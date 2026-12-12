@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "fixture-video",
+      "name": "独立靶场视频规则",
+      "packageName": "cn.local.scrollfixture",
+      "enabled": true,
+      "status": "test-only",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "id": "cn.local.scrollfixture:id/video_surface"
+            },
+            {
+              "id": "cn.local.scrollfixture:id/video_label"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "id": "cn.local.scrollfixture:id/comments_page"
+        },
+        {
+          "id": "cn.local.scrollfixture:id/normal_page"
+        }
+      ],
+      "seek": []
+    },
+    {
+      "id": "xhs-9362-candidate",
+      "name": "小红书 · 视频笔记候选",
+      "packageName": "com.xingin.xhs",
+      "enabled": true,
+      "status": "device-test-candidate",
+      "note": "基于 2026-12-02 小米14 实测页面，正在验收",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "class": "com.xingin.redview.seekbar.VideoSeekBar"
+            },
+            {
+              "id": "com.xingin.xhs:id/noteContentLayout"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "class": "android.widget.EditText"
+        }
+      ],
+      "seek": []
+    },
+    {
+      "id": "x-1245-candidate",
+      "name": "X · 沉浸视频候选",
+      "packageName": "com.twitter.android",
+      "enabled": true,
+      "status": "device-test-candidate",
+      "note": "基于 2026-12-02 小米14 实测页面，正在验收",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "id": "ImmersiveVideo"
+            },
+            {
+              "id": "VideoTab"
+            },
+            {
+              "class": "android.widget.SeekBar"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "id": "post-detail-reply-text-field"
+        }
+      ],
+      "seek": []
+    },
+    {
+      "id": "dewu-650-candidate",
+      "name": "得物 · 视频详情候选",
+      "packageName": "com.shizhuang.duapp",
+      "enabled": true,
+      "status": "device-test-candidate",
+      "note": "基于 2026-12-02 小米14 实测页面，正在验收",
+      "activities": [],
+      "groups": [
+        {
+          "all": [
+            {
+              "id": "com.shizhuang.duapp:id/videoItemRootLayout"
+            },
+            {
+              "id": "com.shizhuang.duapp:id/seekBarVideoV2"
+            }
+          ]
+        }
+      ],
+      "exclude": [
+        {
+          "id": "com.shizhuang.duapp:id/flCommentRoot"
+        },
+        {
+          "id": "com.shizhuang.duapp:id/design_bottom_sheet"
+        }
+      ],
+      "seek": [
+        {
+          "id": "com.shizhuang.duapp:id/seekBarVideoV2"
+        }
+      ]
+    }
+  ]
+}
